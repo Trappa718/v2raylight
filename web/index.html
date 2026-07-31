@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V2Light - конфигуратор V2Ray</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔆 V2Light</h1>
+            <span class="status" id="status-label">⏹ Остановлен</span>
+        </header>
+
+        <main>
+            <aside class="profile-list">
+                <h2>Профили</h2>
+                <ul id="profile-list"></ul>
+                <div class="actions">
+                    <button id="add-profile">➕ Добавить</button>
+                    <button id="import-sub">📡 Подписка</button>
+                </div>
+            </aside>
+
+            <section class="details">
+                <div class="controls">
+                    <button id="start-btn" class="primary">▶ Запустить</button>
+                    <button id="stop-btn" class="secondary">⏹ Остановить</button>
+                </div>
+                <div class="tabs">
+                    <button class="tab active" data-tab="editor">Редактор</button>
+                    <button class="tab" data-tab="logs">Логи</button>
+                </div>
+                <div class="tab-content" id="editor">
+                    <div class="profile-info">
+                        <span id="profile-name"></span>
+                        <span id="profile-id" style="display:none;"></span>
+                    </div>
+                    <textarea id="config-editor" spellcheck="false"></textarea>
+                    <button id="save-config">💾 Сохранить</button>
+                </div>
+                <div class="tab-content" id="logs" style="display:none;">
+                    <div id="log-viewer"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
